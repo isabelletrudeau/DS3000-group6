@@ -1,8 +1,8 @@
 {
     "learning_rate": 0.1,
     "max_depth": 3,
-    "n_estimators": 250,
-    "subsample": 1.0,
+    "n_estimators": 245,
+    "subsample": 0.8,
     "scale_pos_weight": 3.909983633387889,
     "early_stopping_rounds": 20,
     "early_stopping_split": 0.2,

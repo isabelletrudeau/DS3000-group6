@@ -1,0 +1,57 @@
+{
+  "model": "Random Forest (tuned)",
+  "seed": 3000,
+  "hyperparameters": {
+    "bootstrap": true,
+    "ccp_alpha": 0.0,
+    "class_weight": "balanced",
+    "criterion": "gini",
+    "max_depth": 12,
+    "max_features": "sqrt",
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 1,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "n_estimators": 300,
+    "n_jobs": -1,
+    "oob_score": false,
+    "random_state": 3000,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "numeric_features": [
+    "CreditScore",
+    "Age",
+    "Tenure",
+    "Balance",
+    "EstimatedSalary",
+    "HasCrCard",
+    "IsActiveMember"
+  ],
+  "categorical_features": [
+    "Geography",
+    "Gender",
+    "NumOfProducts"
+  ],
+  "split_file": "data/split_assignment.csv (train/val/test by CustomerId, frozen)",
+  "selection_rule": "max Val F1; tie-break Val PR-AUC, then train-val gap",
+  "validation_metrics": {
+    "Val F1": 0.6173120728929385,
+    "Val recall": 0.6642156862745098,
+    "Val precision": 0.5765957446808511,
+    "Val ROC-AUC": 0.8517249236377968,
+    "Val PR-AUC": 0.6849796105550887,
+    "Val accuracy": 0.832
+  },
+  "size": "300 trees, 324,544 nodes",
+  "library_versions": {
+    "python": "3.14.2",
+    "numpy": "2.4.3",
+    "pandas": "3.0.1",
+    "scikit-learn": "1.9.1"
+  },
+  "created": "2026-12-01T03:50:44"
+}
