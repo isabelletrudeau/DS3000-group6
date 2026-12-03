@@ -1,0 +1,14 @@
+{
+  "Model": "Random Forest (tuned)",
+  "Cutoff": 0.38,
+  "Test F1": 0.5754716981132075,
+  "Test precision": 0.4670750382848392,
+  "Test recall": 0.7493857493857494,
+  "Test accuracy": 0.775,
+  "Test PR-AUC": 0.6580279060489115,
+  "TN": 1245,
+  "FP": 348,
+  "FN": 102,
+  "TP": 305,
+  "Estimated test cost": 121400.0
+}
