@@ -66,7 +66,11 @@ The finalist model and decision threshold are selected using the validation spli
 
 ## 7. Expected runtime
 
-About [TODO] minutes for a full run on [TODO: machine, e.g. "a standard Colab CPU runtime"]. The longest steps are the hyperparameter searches in Sections [TODO].
+A complete notebook execution is estimated to take approximately 2–5 minutes on a modern Windows laptop or desktop CPU using Python 3.14.2, excluding dependency installation and dataset download.
+
+The most computationally intensive steps are the hyperparameter searches for the MLP (Section 12), Decision Tree and Random Forest (Section 13), and XGBoost (Section 14).
+
+Runtime varies with hardware, Python environment, and available CPU resources. Previously saved final test results can be displayed without repeating the held-out test evaluation.
 
 ## 8. Final results
 
@@ -82,8 +86,6 @@ The tuned Random Forest was selected as the final model based on its validation 
 ## 9. Final commit
 
 Results in the submitted notebook were produced from commit: `424bce29fcb309d97f6aef2dc87a1a53b9dd15d1`
-
-## 10. Group members and contributions
 
 ## 10. Group members and contributions
 
